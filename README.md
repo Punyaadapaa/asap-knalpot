@@ -151,7 +151,7 @@ laporan per perangkat per hari.
   karena antarmuka belum mengirim field opsionalnya. Aturan 1 sampai 4 dan 6
   sudah jalan.
 
-## Sumber data
+## Sumber data 
 
 | Data | Sumber |
 |---|---|
